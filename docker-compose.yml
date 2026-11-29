@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - '3000:3000'
+    environment:
+      # Both are optional. The app runs fully without them.
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
