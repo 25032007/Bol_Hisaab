@@ -42,9 +42,17 @@ Press **Reset demo** to start again. Every sentence can also be typed.
 4. All money maths is plain code (`src/lib/calculator.js`). AI never calculates.
 5. If the rules cannot understand a sentence and a key is set, Gemini reads it. The same confirmation step still applies.
 
-## Optional Gemini key
+## Environment variables and API keys
 
-Copy `.env.example` to `.env`, add your key and restart. Never commit `.env`.
+All are optional. The app starts and works without any of them.
+
+| Variable | Purpose | Default |
+| --- | --- | --- |
+| `GEMINI_API_KEY` | Google Gemini API key, used only for sentences the built-in rules cannot understand | empty |
+| `GEMINI_MODEL` | Gemini model name | `gemini-3.1-flash-lite` |
+| `PORT` | Server port when running without Docker | `3000` |
+
+To use Gemini, copy `.env.example` to `.env`, add your key and run `docker compose up --build`. Never commit `.env`.
 
 ## When things go wrong
 
